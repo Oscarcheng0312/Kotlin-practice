@@ -58,7 +58,7 @@ const val MAX_RETRIES = 3   // like `public static final int MAX_RETRIES = 3;`
 // 3. String templates & raw strings
 // ---------------------------------------------------------------------
 fun stringTemplates() {
-    val user = "oscar"
+    val user: String = "oscar"
     val items = listOf("a", "b", "c")
     // Java: "Hello " + user + ", you have " + items.size() + " items"
     println("Hello $user, you have ${items.size} items")   // ${expr} for expressions
@@ -83,6 +83,7 @@ fun stringTemplates() {
 // 4. Functions
 // ---------------------------------------------------------------------
 // Syntax: fun name(param: Type): ReturnType { ... }   (type AFTER the name)
+
 fun add(a: Int, b: Int): Int {
     return a + b
 }
